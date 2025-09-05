@@ -1,0 +1,6 @@
+@E_Soq_HostAddress = http://localhost:5105
+
+GET {{E_Soq_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
